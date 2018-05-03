@@ -21,3 +21,14 @@ _export:
   _do:
     echo>: ${verb} ${fruit}
 ```
+
+----
+
+```yaml
++envecho:
+  _export:
+    foo: 445566
+  
+  +do:
+    sh>: echo "${foo}"
+```
