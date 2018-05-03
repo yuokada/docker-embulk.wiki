@@ -40,9 +40,10 @@ timezone: Asia/Tokyo
 schedule:
   daily>: 09:00:00
 
-# _export:
-#   docker:
-#     image: ubuntu:18.04
+_export:
+  docker:
+    image: ubuntu:18.04
+    pull_always: true
 
 +env_echo:
   _export:
@@ -51,3 +52,4 @@ schedule:
   +do:
     sh>: echo "${foo}"
 ```
+see: [Architecture — Digdag 0\.9\.5 documentation](http://docs.digdag.io/architecture.html?highlight=docker)
