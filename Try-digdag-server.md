@@ -33,3 +33,21 @@ _export:
   +do:
     sh>: echo "${foo}"
 ```
+
+```yaml
+timezone: Asia/Tokyo
+
+schedule:
+  daily>: 09:00:00
+
+# _export:
+#   docker:
+#     image: ubuntu:18.04
+
++env_echo:
+  _export:
+    foo: 445566
+  
+  +do:
+    sh>: echo "${foo}"
+```
