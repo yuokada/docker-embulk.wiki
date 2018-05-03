@@ -4,6 +4,7 @@
 
     - [aaua/hello\-digdag](https://github.com/aaua/hello-digdag)
 
+- [digdag/examples at 18d0e1bbfeff23083948dffcec4861fd132ad03c · treasure\-data/digdag](https://github.com/treasure-data/digdag/tree/18d0e1bbfeff23083948dffcec4861fd132ad03c/examples)
 
 ----
 
